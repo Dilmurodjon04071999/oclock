@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To‘liq Timer</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<h1> Real Time Clock</h1>
+  <div id="clock"></div>
+
+  
+  <div id="stopwatch">
+    <span id="minutes">00</span>:<span id="seconds">00</span>:<span id="milliseconds">000</span>
+  </div>
+
+  <div class="buttons">
+    <button class="start" onclick="startStopwatch()">Start</button>
+    <button class="stop" onclick="stopStopwatch()">Stop</button>
+    <button class="reset" onclick="resetStopwatch()">Reset</button>
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>
